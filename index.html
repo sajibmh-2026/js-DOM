@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour of DOM</title>
+    <style>
+        h1{
+            color:gold;
+        }
+        #food-title{
+            color: red;
+            /* background-color: lightgreen; */
+        }
+        .bg-red{
+            background-color: red;
+        }
+        .big{
+            font-size: 3rem ;
+        }
+        .bold{
+            font-weight: 700;
+        }
+    </style>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header>
+        <h1>This is my Header no banner</h1>
+    </header>
+    <main id="main-container">
+         <section id="old-dhaka" class="songs">
+                <h1>Welcome to my DOM</h1>
+                <p>
+                    Lorem ipsum, dolor sit amet <span>oli goli</span>consectetur adipisicing <span>aliyas</span> elit. Distinctio, a.
+                </p>
+                <h1> afdff <span>some text</span> sstot</h1>
+            
+        <ul>
+            <li>safayet</li>
+            <li>bonobas</li>
+            <li id="band">jalali set</li>
+        </ul>
+         </section>
+         <section class="food"
+            <h1 id="food-title">Foods I love</h1>
+            <ul>
+                <li>Rice</li>
+                <li>Potato</li>
+                <li>Fish</li>
+                <li>lentils</li>
+                <li class="foreign">Pizza</li>
+                <li class="foreign">pasta</li>
+                <li class="foreign">Burger</li>
+            </ul>
+         </section>
+         <section id="Players-container">
+            <h1>Players</h1>
+            <ul id="player-list">
+                <li>Messi</li>  
+                <li>Pele</li>
+                <li>Ronaldo</li>
+                <li>Mbappe</li>
+            </ul>
+         </section>
+    </main>
+    <!-- write js method 1 -->
+     <script>
+        // console.log('Hello from javascript!!!')
+        // console.log("hello bole cole gelo")
+        const student = {
+            name: 'Abul miya',
+            id: 121,
+            study: function (subject){
+                // console.log('studying subject:' , subject);
+            }
+        }
+        // document.getElementsByTagName(li)
+        const liCollection = document.getElementsByTagName('li');
+        // console.log(liCollection);
+        for (const li of liCollection){
+            // console.log(li);
+            // console.log(li.innerText);  //safayet,bonobas,jalali set
+        }
+
+        // all h1 tags
+        const allheading = document.getElementsByTagName('h1');
+        for ( const h1 of allheading){
+            // console.log(h1.innerText)
+        }
+        
+            //getElementById
+            const foodTitle = document.getElementById('food-title');
+            // console.log(foodTitle.innerText);
+            // change
+            foodTitle.innerText = 'food I love to eat'; //food I love to eat
+            
+            const bandLi = document.getElementById('band');
+            bandLi.innerText = 'jalali sleeping band'
+            // console.log(bandLi.innerText);
+
+    // getElementsByClassName
+            const foreignFood = document.getElementsByClassName('foreign');
+            console.log(foreignFood);
+            for(const food of foreignFood){
+                // console.log(food.innerText);
+
+            }
+
+    // quary selector all
+            const spanElement = document.querySelectorAll('#old-dhaka p span');
+            for(span of spanElement){
+                // console.log(span.innerText);
+            }
+
+     </script>
+     <script src="js/hello.js"></script>
+     <script src="cssInJs.js"></script>
+     <script src="child.js"></script>
+     <script src="js/append.js"></script>
+</html>

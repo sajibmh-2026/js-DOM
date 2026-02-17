@@ -1,0 +1,11 @@
+li{
+    color:blue;
+}
+
+.section-card{
+    background-color: aquamarine;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 5px solid salmon;
+    border-radius: 15px;
+}
